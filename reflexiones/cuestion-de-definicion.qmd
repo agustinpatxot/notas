@@ -3,7 +3,7 @@ title: "Cuestión de definición"
 orden: 1
 date: 2026-11-29
 description: "Lo que la matemática le puede enseñar a una discusión cotidiana."
-draft: true
+borrador: true
 ---
 
 ¿Cuántas veces nos encontramos discutiendo con otras personas y, luego de un buen rato de discusión agitada, nos damos cuenta de que no estábamos hablando de lo mismo?

@@ -183,3 +183,29 @@ blockquote {
 .en-construccion {
   color: $gris;
 }
+
+// Aviso de borrador (campo `borrador: true` en el encabezado), con forma de callout de Notion
+.aviso-borrador {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  margin: 0.8rem 0 0.4rem;
+  padding: 0.8rem 1rem;
+  border-radius: 4px;
+  background: rgb(251, 243, 219);
+  color: rgb(55, 53, 47);
+  font-size: 0.95rem;
+}
+.aviso-borrador .icono {
+  font-size: 1.1em;
+}
+// Etiqueta «borrador» al lado del título en los listados
+.notion-page-link .etiqueta-borrador {
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: $gris;
+  background: rgba(55, 53, 47, 0.08);
+  border-radius: 3px;
+  padding: 0 0.35rem;
+  margin-left: 0.3rem;
+}

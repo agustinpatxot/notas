@@ -26,6 +26,8 @@ website:
             text: Podcasts recomendados
       - href: curiosidades/index.qmd
         text: Curiosidades
+      - href: viajes.qmd
+        text: Viajes
   page-footer:
     center: "Agustín Patxot"
 

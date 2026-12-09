@@ -8,7 +8,7 @@ Sitio estático hecho con Quarto (`quarto` 1.10, ya instalado). Reemplaza el bor
 - `_partials/title-block.html`: título grande + portada opcional (`cover: /img/archivo.jpg` en el encabezado de la página).
 - `_partials/lista-notion.ejs`: plantilla de listado estilo Notion (usada en `reflexiones/index.qmd` y `curiosidades/index.qmd`).
 - `index.qmd`: portada, armada como el índice de Notion (secciones con divisores y enlaces 📄).
-- `sobre-mi.qmd` (dos columnas: texto y foto), `tesis.qmd`, `lecturas.qmd` (con portada), `podcasts.qmd`.
+- `sobre-mi.qmd` (dos columnas: texto y foto), `tesis.qmd`, `lecturas.qmd` (con portada), `podcasts.qmd`, `viajes.qmd`.
 - `reflexiones/` y `curiosidades/`: una entrada por archivo `.qmd`, ordenadas por el campo `orden` (el orden de Notion).
 - `img/`: imágenes (se copian al sitio por `resources` en `_quarto.yml`). A las fotos sacarles los metadatos EXIF antes de subirlas.
 
@@ -16,7 +16,8 @@ Sitio estático hecho con Quarto (`quarto` 1.10, ya instalado). Reemplaza el bor
 
 - Escribir en castellano rioplatense (voseo), con la voz de Agustín. No reescribir su estilo: corregir ortografía y tildes, y proponer cambios de fondo antes de hacerlos.
 - Cada entrada lleva `title`, `orden`, `date` (AAAA-MM-DD) y `description` en el encabezado (fecha y descripción no se muestran en la página, como en Notion).
-- `draft: true` = borrador: se ve en la vista previa con el perfil `borrador` pero no se publica (`draft-mode: gone`).
+- `borrador: true` = entrada en construcción que **sí se publica**, con un aviso amarillo arriba y la etiqueta «borrador» en los listados (lo arman `_partials/title-block.html` y `_partials/lista-notion.ejs`). Al terminarla, borrar esa línea.
+- `draft: true` = no se publica (`draft-mode: gone`); solo se ve en la vista previa con el perfil `borrador`. Para algo que todavía no quiera mostrar.
 - Lo que falta completar va en comentarios `<!-- Pendiente: ... -->`, que no se ven en la página.
 - Enlace a página estilo Notion: `[[📄]{.icono}[Título]{.texto}](ruta.qmd){.notion-page-link}` dentro de `::: {.notion-links}`.
 - Matemática con `$...$` y `$$...$$` (KaTeX).

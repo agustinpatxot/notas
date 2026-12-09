@@ -1,0 +1,6 @@
+---
+title: "Viajes"
+borrador: true
+---
+
+<!-- Pendiente: en Notion la página estaba vacía. -->

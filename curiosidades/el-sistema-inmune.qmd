@@ -3,7 +3,7 @@ title: "El sistema inmune no necesita conocerte para reconocerte"
 orden: 3
 date: 2026-11-28
 description: "Cómo reconoce tu cuerpo un virus que nunca existió."
-draft: true
+borrador: true
 ---
 
 #### El problema imposible

@@ -3,7 +3,7 @@ title: "Longitud de una circunferencia"
 orden: 1
 date: 2026-11-30
 description: "¿Siempre vale $\\ell = 2\\pi r$? Depende de dónde dibujes el círculo."
-draft: true
+borrador: true
 ---
 
 Todos aprendimos, en algún momento, que la longitud de una circunferencia de radio $r$ es $l=2\pi r$.

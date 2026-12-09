@@ -41,3 +41,9 @@ Este sitio está en construcción, y probablemente me lleve un buen tiempo organ
 ::: {.notion-links}
 [[📄]{.icono}[Curiosidades]{.texto}](curiosidades/index.qmd){.notion-page-link}
 :::
+
+## Viajes
+
+::: {.notion-links}
+[[📄]{.icono}[Viajes]{.texto}](viajes.qmd){.notion-page-link}
+:::

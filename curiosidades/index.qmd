@@ -4,5 +4,5 @@ listing:
   contents: "*.qmd"
   sort: "orden"
   template: ../_partials/lista-notion.ejs
-  fields: [title, orden]
+  fields: [title, orden, borrador]
 ---

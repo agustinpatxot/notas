@@ -18,12 +18,14 @@ website:
         text: Sobre mí
       - href: reflexiones/index.qmd
         text: Reflexiones
-      - text: Recomendaciones
+      - text: Lecturas
         menu:
+          - href: mis-lecturas.qmd
+            text: Mis lecturas
           - href: lecturas.qmd
             text: Lecturas recomendadas
-          - href: podcasts.qmd
-            text: Podcasts recomendados
+      - href: podcasts.qmd
+        text: Podcasts
       - href: curiosidades/index.qmd
         text: Curiosidades
       - href: viajes.qmd

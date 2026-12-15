@@ -1,0 +1,45 @@
+---
+title: "Mis lecturas"
+---
+
+Los libros que fui leyendo. Los que más recomiendo están en [Lecturas recomendadas](lecturas.qmd).
+
+<!-- Pendiente: lista traída de Goodreads (estanterías read, currently-reading y did-not-finish) el 2026-12-15; no están todos. Sumar los que falten. -->
+<!-- Pendiente: el año solo figura donde Goodreads tenía la fecha de lectura cargada. -->
+<!-- Pendiente: ¿The Rise of Scientific Philosophy (Reichenbach), que está en Recomendadas, va en Leídos? -->
+
+## 📖 Leyendo ahora
+
+- *From Bacteria to Bach and Back*, Daniel C. Dennett
+- *The Age of Atheists*, Peter Watson
+- *Convergence*, Peter Watson
+
+## 📚 Leídos
+
+- *The Almanack of Naval Ravikant*, Eric Jorgenson [2022]{.dato}
+- *El monje que vendió su Ferrari*, Robin S. Sharma [2022]{.dato}
+- *Atomic Habits*, James Clear [2022]{.dato}
+- *Lessons in Stoicism*, John Sellars [2021]{.dato}
+- *Ancient Philosophy: A Very Short Introduction*, Julia Annas [2021]{.dato}
+- *The Fabric of the Cosmos*, Brian Greene [2020]{.dato}
+- *The Hidden Reality*, Brian Greene [2020]{.dato}
+- *Philosophy of Science*, Samir Okasha
+- *A Brief History of Time*, Stephen Hawking
+- *Wolfheart* (World of Warcraft), Richard A. Knaak
+- *Sapiens*, Yuval Noah Harari
+- *The Story of Earth*, Robert M. Hazen
+- *The Vital Question*, Nick Lane
+- *How to Be a Stoic*, Massimo Pigliucci
+- *Un libro sobre drogas*, Andrés Rieznik
+- *Pensar con otros*, Guadalupe Nogués
+- *Until the End of Time*, Brian Greene
+- *Tabú*, Andrés Rieznik
+
+## ⏸️ Sin terminar
+
+- *From Eternity to Here*, Sean Carroll
+- *The Black Hole War*, Leonard Susskind
+- *Black Holes & Time Warps*, Kip S. Thorne
+- *Behave*, Robert M. Sapolsky
+- *To Explain the World*, Steven Weinberg
+- *The Scientists*, John Gribbin

@@ -29,10 +29,16 @@ Este sitio está en construcción, y probablemente me lleve un buen tiempo organ
 
 ---
 
+## 📚 Lecturas
+
+::: {.notion-links}
+[[📄]{.icono}[Mis lecturas]{.texto}](mis-lecturas.qmd){.notion-page-link}
+[[📄]{.icono}[Lecturas recomendadas]{.texto}](lecturas.qmd){.notion-page-link}
+:::
+
 ## Recomendaciones
 
 ::: {.notion-links}
-[[📄]{.icono}[Lecturas recomendadas]{.texto}](lecturas.qmd){.notion-page-link}
 [[📄]{.icono}[Podcasts recomendados]{.texto}](podcasts.qmd){.notion-page-link}
 :::
 

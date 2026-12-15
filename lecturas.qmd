@@ -3,6 +3,8 @@ title: "Lecturas recomendadas"
 cover: /img/portada-lecturas.jpg
 ---
 
+La lista completa de lo que fui leyendo está en [Mis lecturas](mis-lecturas.qmd).
+
 ::: {.notion-links}
 [[📄]{.icono}[The Rise of Scientific Philosophy, by Hans Reichenbach]{.texto}]{.notion-page-link}
 :::

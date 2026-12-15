@@ -6,7 +6,6 @@ Los libros que fui leyendo. Los que más recomiendo están en [Lecturas recomend
 
 <!-- Pendiente: lista traída de Goodreads (estanterías read, currently-reading y did-not-finish) el 2026-12-15; no están todos. Sumar los que falten. -->
 <!-- Pendiente: el año solo figura donde Goodreads tenía la fecha de lectura cargada. -->
-<!-- Pendiente: ¿The Rise of Scientific Philosophy (Reichenbach), que está en Recomendadas, va en Leídos? -->
 
 ## 📖 Leyendo ahora
 
@@ -34,6 +33,7 @@ Los libros que fui leyendo. Los que más recomiendo están en [Lecturas recomend
 - *Pensar con otros*, Guadalupe Nogués
 - *Until the End of Time*, Brian Greene
 - *Tabú*, Andrés Rieznik
+- *The Rise of Scientific Philosophy*, Hans Reichenbach
 
 ## ⏸️ Sin terminar
 

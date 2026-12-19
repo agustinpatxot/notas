@@ -9,7 +9,7 @@ project:
 website:
   title: "Notas al margen"
   description: "Ideas, reflexiones y recomendaciones de Agustín Patxot."
-  site-url: "https://agustinpatxot.github.io"
+  site-url: "https://agustinpatxot.github.io/notas"
   # Los borradores (draft: true) no se publican. Para verlos: quarto preview --profile borrador
   draft-mode: gone
   navbar:
@@ -30,6 +30,9 @@ website:
         text: Curiosidades
       - href: viajes.qmd
         text: Viajes
+    right:
+      - href: https://agustinpatxot.github.io/
+        text: Agustín Patxot
   page-footer:
     center: "Agustín Patxot"
 

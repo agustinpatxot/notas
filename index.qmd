@@ -1,6 +1,6 @@
 ---
 title: "Notas al margen"
-cover: /img/portada-la-gran-ola.jpg
+cover: img/portada-la-gran-ola.jpg
 ---
 
 ¡Bienvenido/a! La idea de esta página es compartir ideas, reflexiones y notas de distintos temas que me parecen interesantes, y que fueron transformando mi forma de pensar a lo largo del tiempo.

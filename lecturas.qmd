@@ -1,6 +1,6 @@
 ---
 title: "Lecturas recomendadas"
-cover: /img/portada-lecturas.jpg
+cover: img/portada-lecturas.jpg
 ---
 
 La lista completa de lo que fui leyendo está en [Mis lecturas](mis-lecturas.qmd).
